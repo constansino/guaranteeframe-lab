@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GuaranteeFrame Lab</title>
+    <meta
+      name="description"
+      content="GuaranteeFrame Lab helps freelancers, agencies, and consultants turn a vague guarantee idea into a clearer risk-reversal offer with boundaries, exclusions, and a stronger close."
+    />
+    <meta property="og:title" content="GuaranteeFrame Lab" />
+    <meta
+      property="og:description"
+      content="Generate guarantee headlines, risk-reversal copy, boundaries, exclusions, remedy language, and closing CTAs for service offers."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="hero">
+        <div class="hero__copy">
+          <p class="eyebrow">Service offer -> lower buyer risk -> easier yes</p>
+          <h1>GuaranteeFrame Lab</h1>
+          <p class="hero__lede">
+            Shape a guarantee or risk-reversal so it reduces buying friction without promising
+            something reckless or impossible to control.
+          </p>
+          <div class="hero__chips">
+            <span>Headline</span>
+            <span>Risk reversal</span>
+            <span>Boundary lines</span>
+            <span>Exclusions</span>
+            <span>Close CTA</span>
+          </div>
+        </div>
+
+        <aside class="hero__panel">
+          <p class="hero__panel-label">Best use cases</p>
+          <ul>
+            <li>Productized services</li>
+            <li>Audit-to-project offers</li>
+            <li>Conversion sprints</li>
+            <li>Short advisory engagements</li>
+          </ul>
+        </aside>
+      </header>
+
+      <main class="layout">
+        <section class="panel panel--form">
+          <div class="panel__head">
+            <div>
+              <p class="section-label">Input</p>
+              <h2>Guarantee Inputs</h2>
+            </div>
+            <button id="sampleButton" class="button button--ghost" type="button">Load sample</button>
+          </div>
+
+          <form id="guaranteeForm" class="form-grid">
+            <label class="field">
+              <span>What do you sell?</span>
+              <input
+                id="offer"
+                name="offer"
+                type="text"
+                placeholder="Homepage teardown plus 14-day landing page sprint"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span>Ideal buyer</span>
+              <input
+                id="buyer"
+                name="buyer"
+                type="text"
+                placeholder="Seed-stage SaaS founders with self-serve funnels"
+                required
+              />
+            </label>
+
+            <label class="field field--wide">
+              <span>What buyer risk is blocking the sale?</span>
+              <textarea
+                id="risk"
+                name="risk"
+                rows="3"
+                placeholder="They worry the sprint will take time and money without producing a clear improvement path."
+                required
+              ></textarea>
+            </label>
+
+            <label class="field">
+              <span>What outcome can you reasonably stand behind?</span>
+              <input
+                id="outcome"
+                name="outcome"
+                type="text"
+                placeholder="A prioritized conversion action plan and clearer homepage messaging"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span>Trigger condition</span>
+              <input
+                id="trigger"
+                name="trigger"
+                type="text"
+                placeholder="If the final deliverable does not surface at least three concrete improvement opportunities"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span>Remedy</span>
+              <input
+                id="remedy"
+                name="remedy"
+                type="text"
+                placeholder="I revise the work or refund a defined portion of the fee"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span>Boundary</span>
+              <input
+                id="boundary"
+                name="boundary"
+                type="text"
+                placeholder="Buyer must provide access, feedback, and source materials on time"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span>Exclusion</span>
+              <input
+                id="exclusion"
+                name="exclusion"
+                type="text"
+                placeholder="No guarantee on downstream revenue because implementation and traffic quality sit outside the scope"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span>Proof</span>
+              <input
+                id="proof"
+                name="proof"
+                type="text"
+                placeholder="Lifted trial-to-demo conversion by 18% after tightening homepage and onboarding copy"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span>Tone</span>
+              <select id="tone" name="tone">
+                <option value="measured">Measured</option>
+                <option value="confident">Confident</option>
+                <option value="practical">Practical</option>
+                <option value="sharp">Sharp</option>
+              </select>
+            </label>
+
+            <div class="form-actions">
+              <button class="button" type="submit">Build guarantee</button>
+              <button id="resetButton" class="button button--ghost" type="reset">Reset</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel panel--results">
+          <div class="panel__head">
+            <div>
+              <p class="section-label">Output</p>
+              <h2>Risk-Reversal Pack</h2>
+            </div>
+            <button id="copyButton" class="button button--ghost" type="button">Copy all</button>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <p class="card__label">Guarantee angle</p>
+              <p id="angle" class="muted">A clearer guarantee angle will appear here.</p>
+            </article>
+
+            <article class="card">
+              <p class="card__label">Headline</p>
+              <p id="headline" class="muted">A guarantee headline will appear here.</p>
+            </article>
+
+            <article class="card card--full">
+              <p class="card__label">Guarantee block</p>
+              <pre id="guaranteeBlock" class="output muted">The guarantee block will appear here.</pre>
+            </article>
+
+            <article class="card">
+              <p class="card__label">Boundary line</p>
+              <p id="boundaryLine" class="muted">A boundary line will appear here.</p>
+            </article>
+
+            <article class="card">
+              <p class="card__label">Exclusion line</p>
+              <p id="exclusionLine" class="muted">An exclusion line will appear here.</p>
+            </article>
+
+            <article class="card card--full">
+              <p class="card__label">Sales blurb</p>
+              <pre id="salesBlurb" class="output muted">A short sales blurb will appear here.</pre>
+            </article>
+
+            <article class="card">
+              <p class="card__label">CTA</p>
+              <p id="cta" class="muted">A CTA will appear here.</p>
+            </article>
+
+            <article class="card">
+              <p class="card__label">Settlement wallet</p>
+              <div class="wallet-box">
+                <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+                <button id="walletButton" class="button button--ghost button--small" type="button">
+                  Copy wallet
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
